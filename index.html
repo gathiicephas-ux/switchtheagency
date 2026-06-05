@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch Experiential Events - Event Production & Experiential Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; font-weight: 600; }
+
+        /* Glass morphism effect */
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .glass-dark {
+            background: rgba(30, 30, 40, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Gradient text */
+        .gradient-text {
+            background: linear-gradient(135deg, #7C3AED 0%, #EC4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Smooth scroll behavior */
+        html { scroll-behavior: smooth; }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(124, 58, 237, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(124, 58, 237, 0.6); }
+        }
+
+        .animate-fadeInUp { animation: fadeInUp 0.6s ease-out; }
+        .animate-slideInRight { animation: slideInRight 0.6s ease-out; }
+        .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+
+        /* Hover effects */
+        .card-hover {
+            transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(124, 58, 237, 0.15);
+        }
+
+        /* Focus states for accessibility */
+        button:focus, a:focus {
+            outline: 2px solid #7C3AED;
+            outline-offset: 2px;
+        }
+
+        /* Reduced motion support */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* Smooth transitions for interactive elements */
+        button, a, [role="button"] {
+            transition: all 200ms ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-gradient-to-br from-purple-600 to-pink-500 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-sm">S</span>
+                    </div>
+                    <span class="font-bold text-gray-900 text-lg">SWITCH</span>
+                </div>
+
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="#services" class="text-gray-700 hover:text-purple-600 transition-colors cursor-pointer font-medium">Services</a></li>
+                    <li><a href="#portfolio" class="text-gray-700 hover:text-purple-600 transition-colors cursor-pointer font-medium">Portfolio</a></li>
+                    <li><a href="#about" class="text-gray-700 hover:text-purple-600 transition-colors cursor-pointer font-medium">About</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-purple-600 transition-colors cursor-pointer font-medium">Contact</a></li>
+                </ul>
+
+                <button class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-2 rounded-lg transition-colors cursor-pointer font-semibold">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-purple-50 via-white to-pink-50 -z-10"></div>
+
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-fadeInUp">
+                    <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                        <span class="gradient-text">Doing Everything Intelligently Well</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        From strategic events to immersive experiential marketing, we transform your vision into unforgettable moments that drive real business results.
+                    </p>
+                    <div class="flex gap-4">
+                        <button class="bg-purple-600 hover:bg-purple-700 text-white px-8 py-3 rounded-lg font-semibold cursor-pointer transition-colors">
+                            Explore Services
+                        </button>
+                        <button class="border-2 border-purple-600 text-purple-600 hover:bg-purple-50 px-8 py-3 rounded-lg font-semibold cursor-pointer transition-colors">
+                            View Our Work
+                        </button>
+                    </div>
+                </div>
+
+                <div class="animate-slideInRight">
+                    <div class="rounded-2xl h-96 overflow-hidden shadow-2xl">
+                        <img src="images/9A7A2531.jpg" alt="Professional corporate event setup" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600">Comprehensive event solutions tailored to your business goals</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer shadow-lg group bg-white">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img src="images/IMG_4741.jpg" alt="Strategic Events" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-gray-900">Strategic Events</h3>
+                        <p class="text-gray-600 mb-4">Meetings, incentives, and corporate events designed to maximize ROI and engagement.</p>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>✓ Full event planning</li>
+                            <li>✓ Venue selection</li>
+                            <li>✓ Attendee management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer shadow-lg group bg-white">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img src="images/IMG_9842.jpg" alt="Experiential Marketing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-gray-900">Experiential Marketing</h3>
+                        <p class="text-gray-600 mb-4">Immersive brand activations including pop-ups, roadshows, and guerrilla marketing.</p>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>✓ Brand activations</li>
+                            <li>✓ Pop-up stores</li>
+                            <li>✓ Sampling campaigns</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer shadow-lg group bg-white">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img src="images/9A7A2531.jpg" alt="Production & Media" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-gray-900">Production & Media</h3>
+                        <p class="text-gray-600 mb-4">Professional videography, photography, and live streaming services.</p>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>✓ HD videography</li>
+                            <li>✓ Live streaming</li>
+                            <li>✓ Content creation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer shadow-lg group bg-white">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img src="images/9A7A2533(1).jpg" alt="Gifting & Branding" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-gray-900">Gifting & Branding</h3>
+                        <p class="text-gray-600 mb-4">Curated gifting solutions and corporate branding materials to elevate your brand.</p>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>✓ Custom gifts</li>
+                            <li>✓ Merchandise design</li>
+                            <li>✓ Swag management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer shadow-lg group bg-white">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img src="images/9A7A2536.jpg" alt="Media & PR" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-gray-900">Media & PR</h3>
+                        <p class="text-gray-600 mb-4">Strategic media buying and public relations to amplify your message.</p>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>✓ Media placements</li>
+                            <li>✓ Press releases</li>
+                            <li>✓ Crisis management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer shadow-lg group bg-white">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img src="images/GRAD6785.jpg" alt="Digital Solutions" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-gray-900">Digital Solutions</h3>
+                        <p class="text-gray-600 mb-4">Custom CRM systems, digital ads, and technology integration for seamless events.</p>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>✓ CRM development</li>
+                            <li>✓ Digital advertising</li>
+                            <li>✓ Website solutions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Iconic Projects</h2>
+                <p class="text-xl text-gray-600">Transformative events that moved markets and audiences</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Portfolio Item 1 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer group shadow-lg">
+                    <div class="h-64 relative overflow-hidden bg-gray-200">
+                        <img src="images/IMG_4741.jpg" alt="Mama Ida Odinga Library Fundraiser" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
+                            <div class="p-6 text-white w-full">
+                                <p class="text-4xl font-bold">200M+</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-white">
+                        <h3 class="text-2xl font-bold mb-2">Mama Ida Odinga Library Fundraiser</h3>
+                        <p class="text-gray-600 mb-4">Raised 200+ million Kenya Shillings through strategic event conceptualization and digital integration (August 2020)</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-semibold">Fundraising</span>
+                            <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-full text-sm font-semibold">Hybrid Event</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer group shadow-lg">
+                    <div class="h-64 relative overflow-hidden bg-gray-200">
+                        <img src="images/9A7A2533(1).jpg" alt="Microsoft East Africa Events" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
+                            <div class="p-6 text-white w-full">
+                                <p class="text-4xl font-bold">20+</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-white">
+                        <h3 class="text-2xl font-bold mb-2">Microsoft East Africa Events</h3>
+                        <p class="text-gray-600 mb-4">Managed 20+ events over 3 years including product launches, conferences, and corporate activations</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-semibold">Tech</span>
+                            <span class="bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full text-sm font-semibold">Ongoing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer group shadow-lg">
+                    <div class="h-64 relative overflow-hidden bg-gray-200">
+                        <img src="images/IMG_9842.jpg" alt="AA Kenya 100-Year Celebration" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
+                            <div class="p-6 text-white w-full">
+                                <p class="text-4xl font-bold">100</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-white">
+                        <h3 class="text-2xl font-bold mb-2">AA Kenya 100-Year Celebration</h3>
+                        <p class="text-gray-600 mb-4">Orchestrated centennial celebration at KICC with full production management and exhibition setup (December 2019)</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold">Milestone</span>
+                            <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-sm font-semibold">Large-scale</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="card-hover rounded-xl overflow-hidden cursor-pointer group shadow-lg">
+                    <div class="h-64 relative overflow-hidden bg-gray-200">
+                        <img src="images/GRAD6785.jpg" alt="Koroga Festival - Tatu City" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
+                            <div class="p-6 text-white w-full">
+                                <p class="text-4xl font-bold">15K+</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-white">
+                        <h3 class="text-2xl font-bold mb-2">Koroga Festival - Tatu City</h3>
+                        <p class="text-gray-600 mb-4">End-to-end production for 15,000+ attendees including stage setup, VIP lounges, and entertainment (2019)</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-semibold">Festival</span>
+                            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-semibold">Production</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Event Gallery</h2>
+                <p class="text-xl text-gray-600">A glimpse into the experiences we create</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]">
+                <!-- Large featured image -->
+                <div class="md:col-span-2 md:row-span-2 rounded-xl overflow-hidden shadow-xl cursor-pointer group">
+                    <img src="images/9A7A2531.jpg" alt="Corporate event setup" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+
+                <!-- Small images -->
+                <div class="rounded-xl overflow-hidden shadow-xl cursor-pointer group">
+                    <img src="images/IMG_9842.jpg" alt="Event details" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+
+                <div class="rounded-xl overflow-hidden shadow-xl cursor-pointer group">
+                    <img src="images/IMG_4741.jpg" alt="Formal event setup" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+
+                <div class="rounded-xl overflow-hidden shadow-xl cursor-pointer group">
+                    <img src="images/9A7A2536.jpg" alt="Event atmosphere" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+
+                <div class="rounded-xl overflow-hidden shadow-xl cursor-pointer group">
+                    <img src="images/GRAD6785.jpg" alt="Youth event" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+
+                <div class="md:col-span-2 rounded-xl overflow-hidden shadow-xl cursor-pointer group">
+                    <img src="images/9A7A2665.jpg" alt="Grand event production" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 px-4 bg-gradient-to-r from-purple-600 to-pink-600">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center text-white">
+                    <div class="text-5xl font-bold mb-2">50+</div>
+                    <p class="text-xl font-semibold">Events Delivered</p>
+                    <p class="text-purple-100 mt-1">From concept to execution</p>
+                </div>
+                <div class="text-center text-white">
+                    <div class="text-5xl font-bold mb-2">100K+</div>
+                    <p class="text-xl font-semibold">Attendees Engaged</p>
+                    <p class="text-purple-100 mt-1">Memorable experiences created</p>
+                </div>
+                <div class="text-center text-white">
+                    <div class="text-5xl font-bold mb-2">50+</div>
+                    <p class="text-xl font-semibold">Brands Partnered</p>
+                    <p class="text-purple-100 mt-1">From Fortune 500 to startups</p>
+                </div>
+                <div class="text-center text-white">
+                    <div class="text-5xl font-bold mb-2">10+</div>
+                    <p class="text-xl font-semibold">Years Combined Experience</p>
+                    <p class="text-purple-100 mt-1">Industry expertise & excellence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">Who We Are</h2>
+                    <p class="text-lg text-gray-600 mb-4 leading-relaxed">
+                        Switch Experiential Events is a turnkey production and conceptual design company that specializes in delivering exceptional experiential events. We pride ourselves on exceeding client expectations by delivering superior customer service as a seamless extension of your team.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Our experienced, creative team of professionals creates solutions that make it easy to get results. We offer strategic event expertise to engage, connect, and inspire, delivering top-notch experiential events.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="text-2xl">✓</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Business-Focused Approach</h4>
+                                <p class="text-gray-600">We focus on your business goals and maximize ROI with every event</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-2xl">✓</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Transparent Process</h4>
+                                <p class="text-gray-600">You have complete visibility and control throughout event management</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-2xl">✓</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Measurable Results</h4>
+                                <p class="text-gray-600">Every event is designed to evoke specific responses and drive action</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass rounded-2xl p-12 bg-gradient-to-br from-purple-50 to-pink-50">
+                    <h3 class="text-2xl font-bold mb-8 text-center">Our Leadership</h3>
+                    <div class="space-y-6">
+                        <div class="border-b border-gray-200 pb-6">
+                            <h4 class="font-bold text-lg text-purple-600">Cephas Gathii</h4>
+                            <p class="text-sm text-gray-600 mb-2">Managing Partner & Director</p>
+                            <p class="text-gray-600 text-sm">2x Top 40 Under 40 Award winner, Tony Elumelu Foundation alumnus with vision to empower 100,000 youth-owned SMEs</p>
+                        </div>
+                        <div class="border-b border-gray-200 pb-6">
+                            <h4 class="font-bold text-lg text-purple-600">Eric Wachira</h4>
+                            <p class="text-sm text-gray-600 mb-2">Managing Partner & Director</p>
+                            <p class="text-gray-600 text-sm">Financial management expert with experience at P&G, Multichoice, and Unilever ensuring sustainable operations</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-purple-600">Ken Ouma</h4>
+                            <p class="text-sm text-gray-600 mb-2">Managing Partner & Director</p>
+                            <p class="text-gray-600 text-sm">7+ years in brand activations and campaigns, expertise in brand launches and roadshow planning</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Let's Create Something Amazing</h2>
+                <p class="text-xl text-gray-600">Get in touch with our team to discuss your next event</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <!-- Contact Form -->
+                <div class="glass rounded-xl p-8">
+                    <h3 class="text-2xl font-bold mb-6">Send us a Message</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">Full Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all" placeholder="Your name" />
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all" placeholder="your@email.com" />
+                        </div>
+                        <div>
+                            <label for="service" class="block text-sm font-semibold text-gray-700 mb-2">Service Interested In</label>
+                            <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all cursor-pointer">
+                                <option>Select a service</option>
+                                <option>Strategic Events</option>
+                                <option>Experiential Marketing</option>
+                                <option>Production & Media</option>
+                                <option>Digital Solutions</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all" placeholder="Tell us about your event..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-lg font-semibold cursor-pointer transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div class="glass rounded-xl p-8">
+                        <h3 class="text-2xl font-bold mb-6">Contact Details</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <p class="text-gray-600 text-sm font-semibold mb-2">LOCATION</p>
+                                <p class="text-gray-900 font-semibold">3rd Floor, The Promenade</p>
+                                <p class="text-gray-900 font-semibold">General Mathenge Road, Westlands</p>
+                                <p class="text-gray-900 font-semibold">Nairobi, Kenya</p>
+                            </div>
+                            <div>
+                                <p class="text-gray-600 text-sm font-semibold mb-2">PHONE</p>
+                                <a href="tel:+254728702369" class="text-purple-600 hover:text-purple-700 font-semibold cursor-pointer">+254 728 702 369</a><br/>
+                                <a href="tel:+254707562091" class="text-purple-600 hover:text-purple-700 font-semibold cursor-pointer">+254 707 562 091</a><br/>
+                                <a href="tel:+254731308063" class="text-purple-600 hover:text-purple-700 font-semibold cursor-pointer">+254 731 308 063</a>
+                            </div>
+                            <div>
+                                <p class="text-gray-600 text-sm font-semibold mb-2">EMAIL</p>
+                                <a href="mailto:info@switchtheagency.co.ke" class="text-purple-600 hover:text-purple-700 font-semibold cursor-pointer">info@switchtheagency.co.ke</a><br/>
+                                <a href="mailto:events@switchtheagency.co.ke" class="text-purple-600 hover:text-purple-700 font-semibold cursor-pointer">events@switchtheagency.co.ke</a>
+                            </div>
+                            <div>
+                                <p class="text-gray-600 text-sm font-semibold mb-2">WEBSITE</p>
+                                <a href="http://www.switchtheagency.co.ke" class="text-purple-600 hover:text-purple-700 font-semibold cursor-pointer">www.switchtheagency.co.ke</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-br from-purple-400 to-pink-400 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">S</span>
+                        </div>
+                        <span class="font-bold text-lg">SWITCH</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Doing everything intelligently well</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">Strategic Events</a></li>
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">Experiential Marketing</a></li>
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">Production & Media</a></li>
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">Digital Solutions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#about" class="hover:text-white cursor-pointer transition-colors">About Us</a></li>
+                        <li><a href="#portfolio" class="hover:text-white cursor-pointer transition-colors">Portfolio</a></li>
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">Blog</a></li>
+                        <li><a href="#contact" class="hover:text-white cursor-pointer transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Follow Us</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">Facebook</a></li>
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">LinkedIn</a></li>
+                        <li><a href="#" class="hover:text-white cursor-pointer transition-colors">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-center text-gray-400 text-sm">
+                    © 2025 Switch Experiential Events. All rights reserved. | <a href="#" class="hover:text-white cursor-pointer">Privacy Policy</a> | <a href="#" class="hover:text-white cursor-pointer">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

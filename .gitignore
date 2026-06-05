@@ -1,0 +1,40 @@
+# System Files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Development
+node_modules/
+.env
+.env.local
+dist/
+build/
+
+# OS
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Claude Code
+.claude/
+
+# Keep these files
+!.gitkeep
+!index.html
+!README.md
+!WEBSITE_UPDATES.md
+!/images/**
